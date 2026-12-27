@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>A letter for xianing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="lights" id="lights">
+      <svg viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 10Q25 62 50 10Q75 62 100 10" vector-effect="non-scaling-stroke" stroke-width="2.5"/>
+      </svg>
+  </div>
+  <div class="moon" aria-hidden="true"></div>
+  <div aria-hidden="true">
+      <i class="star" style="top:105px;left:9%">★</i>
+      <i class="star" style="top:145px;left:28%;font-size:.7rem">★</i>
+      <i class="star" style="top:100px;left:58%;font-size:.8rem">★</i>
+      <i class="star" style="top:220px;left:4%;font-size:.7rem">★</i>
+      <i class="star" style="top:250px;right:4%">★</i>
+      <i class="star" style="top:96px;left:38%;font-size:.55rem">★</i>
+      <i class="star" style="top:175px;left:14%">★</i>
+      <i class="star" style="top:125px;left:74%;font-size:.65rem">★</i>
+      <i class="star" style="top:185px;right:12%;font-size:.8rem">★</i>
+      <i class="star" style="top:320px;left:7%;font-size:.9rem">★</i>
+      <i class="star" style="top:360px;right:8%;font-size:.6rem">★</i>
+      <i class="star" style="top:430px;left:3%;font-size:.6rem">★</i>
+      <i class="star" style="top:470px;right:5%">★</i>
+      <i class="star" style="top:540px;left:12%;font-size:.75rem">★</i>
+      <i class="star" style="top:590px;right:16%;font-size:.55rem">★</i>
+  </div>
+  <main>
+      <button id="env" aria-label="Open your letter">
+          <span class="flip">
+              <span class="face front">
+                  <span class="to" id="name"></span>
+              </span>
+              <span class="face back">
+                  <span class="flap"></span>
+              </span>
+          </span>
+      </button>
+      <figure class="polaroid">
+          <img src="images/photo1.jpg" alt="Our photo by the Christmas lights">
+      </figure>
+      <figure class="polaroid">
+          <img src="images/photo2.jpg" alt="Another one by the lights">
+      </figure>
+      <figure class="polaroid">
+          <img src="images/photo3.jpg" alt="Our mirror selfie">
+      </figure>
+      <figure class="polaroid">
+          <img src="images/photo4.jpg" alt="Holding a sunflower bouquet">
+      </figure>
+      <figure class="polaroid">
+          <img src="images/photo5.jpg" alt="Puff pies poster">
+      </figure>
+      <figure class="polaroid">
+          <img src="images/photo6.jpg" alt="Our pizza date">
+      </figure>
+      <article id="letter" hidden>
+          <p id="to"></p>
+          <div id="body"></div>
+          <p id="from"></p>
+      </article>
+      <button class="btn" id="close" hidden>Close the letter</button>
+      <button class="btn" id="shake">Let it snow</button>
+  </main>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
